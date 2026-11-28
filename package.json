@@ -1,16 +1,16 @@
 {
-  "homepage": "https://kaavyanannapaneni.github.io/<repo-name>/",
+  "homepage": "https://kaavyanannapaneni.github.io/browser-details/",
   "name": "browser-details",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview",
-    "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "preview": "vite preview"
   },
   "dependencies": {
     "@ant-design/icons": "^6.3.2",

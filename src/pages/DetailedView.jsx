@@ -7,7 +7,6 @@ import { ArrowLeftOutlined } from '@ant-design/icons'
 const DetailedView = () => {
   const { id } = useParams()
   const detail = details.find((item) => item.id === id)
-  console.log('detail', detail.signals)
 
   const navigate = useNavigate()
   return (

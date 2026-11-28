@@ -6,7 +6,6 @@ import { RightOutlined } from '@ant-design/icons'
 
 const Overview = ({ onCardClicked }) => {
   const date = new Date()
-  console.log(date)
 
   return (
     <>
@@ -60,8 +59,6 @@ const Overview = ({ onCardClicked }) => {
           const overviewSignals = category.signals.filter(
             (signal) => signal.showInOverView,
           )
-
-          // console.log(category)
 
           return (
             <Card
