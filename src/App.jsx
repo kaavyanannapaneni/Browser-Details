@@ -29,7 +29,6 @@ const App = () => {
   const currentYear = new Date().getFullYear()
   const [viewPage, setViewPage] = useState('/')
   const handleClick = (viewPage) => {
-    console.log('viewPage', viewPage)
     setViewPage(viewPage)
   }
 
