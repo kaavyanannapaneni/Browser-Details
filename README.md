@@ -1,6 +1,6 @@
-#Browser Details
+# Browser Details
 
-WIP
+[Link](https://kaavyanannapaneni.github.io/browser-details/) - WIP
 
 ## Installation
 
